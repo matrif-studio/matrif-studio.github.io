@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.pandarescue.game",
+      "sha256_cert_fingerprints": [
+        "02:41:71:72:BB:39:C8:37:CF:8A:55:A5:03:54:87:4A:76:13:25:44:62:46:98:EB:C8:D5:DA:BF:00:07:4C:4E",
+        "0B:02:BF:05:1F:E9:43:99:54:46:23:C4:12:C5:61:DB:09:9F:E0:55:EC:A8:B2:FF:D4:75:FA:4A:56:A5:F7:48",
+        "28:72:4F:D6:C8:2C:2A:C6:C0:B1:10:40:58:C0:7C:32:4B:F3:3B:A6:0C:D7:9A:51:05:34:BE:8B:BC:EF:1B:E4"
+      ]
+    }
+  }
+]
